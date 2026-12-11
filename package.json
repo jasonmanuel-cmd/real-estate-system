@@ -18,7 +18,7 @@
     "etl:run": "npm run etl:run --workspace=backend"
   },
   "devDependencies": {
-    "concurrently": "^10.0.7"
+    "concurrently": "^10.1.0"
   },
   "engines": {
     "node": ">=18.0.0",
